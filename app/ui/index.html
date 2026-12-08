@@ -109,6 +109,7 @@
   /* A newer release on GitHub (app/updates.js). */
   .update { display: flex; align-items: center; gap: 12px; width: 100%; margin-bottom: 18px; padding: 12px 14px; border: 0; background: var(--accent); color: var(--ink); text-align: left; cursor: pointer; transition: background .2s; }
   .update:hover { background: var(--paper); }
+  .update[hidden] { display: none; } /* display:flex above would otherwise override hidden */
   .update .t { flex: 1; }
   .update b { display: block; font: 700 14px/1.2 var(--display); }
   .update small { display: block; font-size: 11.5px; opacity: .75; }
