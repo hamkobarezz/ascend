@@ -1,0 +1,2596 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AfterEffectsProject xmlns="http://www.adobe.com/products/aftereffects" majorVersion="1" minorVersion="0">
+	<svap bdata="0f100643"/>
+	<head bdata="006100020f100643800000000000000e00000161"/>
+	<nhed bdata="0001000000000005000100001e1002000000fde98affb4b1000000ea8affb4b0"/>
+	<nnhd bdata="0001000000000005000100000000001e00000010020000000000fde98affb4b1000000ea8affb4b0"/>
+	<adfr bdata="40e7700000000000"/>
+	<Pefl>
+	</Pefl>
+	<qtlg bdata="00"/>
+	<gpuG>
+		<string>7ee0ab59-822d-44cc-ac10-16279d041016</string>
+	</gpuG>
+	<sfnm>
+		<string>Solids</string>
+		<sfid bdata="00000000"/>
+	</sfnm>
+	<mrid bdata="00000000"/>
+	<acer bdata="01"/>
+	<CPPl>
+	</CPPl>
+	<cpid bdata="ffffffffffffffffffffffffffffffff"/>
+	<dwga bdata="01000000"/>
+	<pcms bdata="01"/>
+	<string>{"lutInterpolationMethod":1,"ocioConfigurationFile":"ACES 1.2"}</string>
+	<PwCs bdata="01"/>
+	<string>{}</string>
+	<pdvc bdata="01"/>
+	<string>{}</string>
+	<ProjectXMPMetadata><![CDATA[<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 9.1-c003 79.9690a87, 2025/03/06-19:12:03        ">
+   <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+      <rdf:Description rdf:about=""
+            xmlns:dc="http://purl.org/dc/elements/1.1/"
+            xmlns:xmp="http://ns.adobe.com/xap/1.0/"
+            xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"
+            xmlns:stEvt="http://ns.adobe.com/xap/1.0/sType/ResourceEvent#"
+            xmlns:stRef="http://ns.adobe.com/xap/1.0/sType/ResourceRef#">
+         <dc:format>application/vnd.adobe.aftereffects.project</dc:format>
+         <xmp:CreatorTool>Adobe After Effects 2026 (Windows)</xmp:CreatorTool>
+         <xmp:CreateDate>2026-11-23T22:26:38+03:00</xmp:CreateDate>
+         <xmp:MetadataDate>2026-12-08T21:48:03+03:00</xmp:MetadataDate>
+         <xmp:ModifyDate>2026-12-08T21:48:03+03:00</xmp:ModifyDate>
+         <xmpMM:InstanceID>xmp.iid:237b842d-59e8-794d-94d7-c7a89e843b18</xmpMM:InstanceID>
+         <xmpMM:DocumentID>xmp.did:237b842d-59e8-794d-94d7-c7a89e843b18</xmpMM:DocumentID>
+         <xmpMM:OriginalDocumentID>xmp.did:92cd1a91-583f-a24b-902c-ad7c1e35b6c8</xmpMM:OriginalDocumentID>
+         <xmpMM:History>
+            <rdf:Seq>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>created</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:92cd1a91-583f-a24b-902c-ad7c1e35b6c8</stEvt:instanceID>
+                  <stEvt:when>2026-11-23T22:26:38+03:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe After Effects 2026 (Windows)</stEvt:softwareAgent>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>saved</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:3bd21f00-4384-8248-a94e-4c0c9ea380e2</stEvt:instanceID>
+                  <stEvt:when>2026-11-23T22:26:38+03:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe After Effects 2026 (Windows)</stEvt:softwareAgent>
+                  <stEvt:changed>/content</stEvt:changed>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>saved</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:21d502b5-0e4a-a540-bb48-0be4db0a366a</stEvt:instanceID>
+                  <stEvt:when>2026-12-08T21:47:50+03:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe After Effects 2026 (Windows)</stEvt:softwareAgent>
+                  <stEvt:changed>/content</stEvt:changed>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>derived</stEvt:action>
+                  <stEvt:parameters>saved to new location</stEvt:parameters>
+               </rdf:li>
+               <rdf:li rdf:parseType="Resource">
+                  <stEvt:action>saved</stEvt:action>
+                  <stEvt:instanceID>xmp.iid:237b842d-59e8-794d-94d7-c7a89e843b18</stEvt:instanceID>
+                  <stEvt:when>2026-12-08T21:48:03+03:00</stEvt:when>
+                  <stEvt:softwareAgent>Adobe After Effects 2026 (Windows)</stEvt:softwareAgent>
+                  <stEvt:changed>/</stEvt:changed>
+               </rdf:li>
+            </rdf:Seq>
+         </xmpMM:History>
+         <xmpMM:DerivedFrom rdf:parseType="Resource">
+            <stRef:instanceID>xmp.iid:21d502b5-0e4a-a540-bb48-0be4db0a366a</stRef:instanceID>
+            <stRef:documentID>xmp.did:92cd1a91-583f-a24b-902c-ad7c1e35b6c8</stRef:documentID>
+            <stRef:originalDocumentID>xmp.did:92cd1a91-583f-a24b-902c-ad7c1e35b6c8</stRef:originalDocumentID>
+         </xmpMM:DerivedFrom>
+      </rdf:Description>
+   </rdf:RDF>
+</x:xmpmeta>
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                           
+<?xpacket end="w"?>]]></ProjectXMPMetadata>
+	<ExEn>
+		<string>javascript-1.0</string>
+	</ExEn>
+	<Fold>
+		<fdta bdata="00000000000000000000ff8aea00"/>
+		<Item>
+			<iide bdata="01000000"/>
+			<idpc bdata="0000000000000000"/>
+			<idta bdata="000400000000000000000000000000000000000100000020000000000000000000000000000000000000000000000000000000000000000000000f000000000000000000000000000000000000000000e73e0154"/>
+			<string>EDIT THE GRADIENT</string>
+			<dats>
+				<numS>
+					<string>0</string>
+				</numS>
+			</dats>
+			<cdta bdata="000100010000040000007800000000000000025800000000000078000000000000000258ffffffff0000025800025800000078000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002580190000000010000000100000000001e0000000000000000000000000001000000b400000168000000000000016800000000000000000000008000000010"/>
+			<cdrp bdata="00"/>
+			<comr bdata="00"/>
+			<PRin>
+				<prin bdata="00000000414442452045736368657200000000000000000000000000000000000000000000000000000000000000000000000000436c6173736963203344000000000000000000000000000000000000000000000000000000000000000000000000000000000001"/>
+				<prda bdata="000000010000000000000000"/>
+			</PRin>
+			<Layr>
+				<ldta bdata="0000000d000200000000000100000000000078000000000000007800000258000000780000010087000000000000000000000000000000000000000100080000417363656e64204772616469656e7400000000000000000000000000000000000000000200000000000000000000000100000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000"/>
+				<string>Ascend Gradient</string>
+				<tdgp>
+					<tdsb bdata="00000001"/>
+					<tdsn>
+						<string/>
+					</tdsn>
+					<tdmn bdata="4144424520526f6f7420566563746f72732047726f75700000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000401"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520566563746f722047726f75700000000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>Shape</string>
+							</tdsn>
+							<tdmn bdata="4144424520566563746f72732047726f757000000000000000000000000000000000000000000000"/>
+							<tdgp>
+								<tdsb bdata="00000401"/>
+								<tdsn>
+									<string>-_0_/-</string>
+								</tdsn>
+								<tdmn bdata="4144424520566563746f72205368617065202d205265637400000000000000000000000000000000"/>
+								<tdgp>
+									<tdsb bdata="00000001"/>
+									<tdsn>
+										<string>Rectangle Path 1</string>
+									</tdsn>
+									<tdmn bdata="4144424520566563746f7220526563742053697a6500000000000000000000000000000000000000"/>
+									<tdbs>
+										<tdsb bdata="00000001"/>
+										<tdsn>
+											<string>-_0_/-</string>
+										</tdsn>
+										<tdb4 bdata="db99000200010000ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+										<cdat bdata="4079000000000000406900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+										<tdum bdata="c0df400000000000"/>
+										<tduM bdata="40df400000000000"/>
+									</tdbs>
+									<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+								</tdgp>
+								<tdmn bdata="4144424520566563746f722047726170686963202d20472d5374726f6b6500000000000000000000"/>
+								<tdgp>
+									<tdsb bdata="00000001"/>
+									<tdsn>
+										<string>Gradient Stroke 1</string>
+									</tdsn>
+									<tdmn bdata="4144424520566563746f722047726164205374617274205074000000000000000000000000000000"/>
+									<tdbs>
+										<tdsb bdata="00000001"/>
+										<tdsn>
+											<string>-_0_/-</string>
+										</tdsn>
+										<tdb4 bdata="db990002000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+										<cdat bdata="c06900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+									</tdbs>
+									<tdmn bdata="4144424520566563746f72204772616420456e642050740000000000000000000000000000000000"/>
+									<tdbs>
+										<tdsb bdata="00000001"/>
+										<tdsn>
+											<string>-_0_/-</string>
+										</tdsn>
+										<tdb4 bdata="db990002000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+										<cdat bdata="406900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+									</tdbs>
+									<tdmn bdata="4144424520566563746f72204772616420436f6c6f72730000000000000000000000000000000000"/>
+									<GCst>
+										<tdbs>
+											<tdsb bdata="00000001"/>
+											<tdsn>
+												<string>-_0_/-</string>
+											</tdsn>
+											<tdb4 bdata="db99000100070000ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000001000800000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+											<cdat bdata="00000000"/>
+										</tdbs>
+										<GCky>
+											<string>&lt;?xml version='1.0'?&gt;&#xA;&lt;prop.map version='4'&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Gradient Color Data&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Alpha Stops&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops List&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stop-0&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops Alpha&lt;/key&gt;&#xA;&lt;array&gt;&#xA;&lt;array.type&gt;&lt;float/&gt;&lt;/array.type&gt;&#xA;&lt;float&gt;0&lt;/float&gt;&#xA;&lt;float&gt;0.5&lt;/float&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;/array&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stop-1&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops Alpha&lt;/key&gt;&#xA;&lt;array&gt;&#xA;&lt;array.type&gt;&lt;float/&gt;&lt;/array.type&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;float&gt;0.5&lt;/float&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;/array&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops Size&lt;/key&gt;&#xA;&lt;int type='unsigned' size='32'&gt;2&lt;/int&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Color Stops&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops List&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stop-0&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops Color&lt;/key&gt;&#xA;&lt;array&gt;&#xA;&lt;array.type&gt;&lt;float/&gt;&lt;/array.type&gt;&#xA;&lt;float&gt;0&lt;/float&gt;&#xA;&lt;float&gt;0.5&lt;/float&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;float&gt;0.53333336&lt;/float&gt;&#xA;&lt;float&gt;0&lt;/float&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;/array&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stop-1&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops Color&lt;/key&gt;&#xA;&lt;array&gt;&#xA;&lt;array.type&gt;&lt;float/&gt;&lt;/array.type&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;float&gt;0.5&lt;/float&gt;&#xA;&lt;float&gt;0.53333336&lt;/float&gt;&#xA;&lt;float&gt;0&lt;/float&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;/array&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops Size&lt;/key&gt;&#xA;&lt;int type='unsigned' size='32'&gt;2&lt;/int&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Gradient Colors&lt;/key&gt;&#xA;&lt;string&gt;1.0&lt;/string&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.map&gt;&#xA;</string>
+										</GCky>
+									</GCst>
+									<tdmn bdata="4144424520566563746f72205374726f6b6520576964746800000000000000000000000000000000"/>
+									<tdbs>
+										<tdsb bdata="00000001"/>
+										<tdsn>
+											<string>-_0_/-</string>
+										</tdsn>
+										<tdb4 bdata="db99000100010000ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000408000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+										<cdat bdata="40280000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+										<tdum bdata="0000000000000000"/>
+										<tduM bdata="4059000000000000"/>
+									</tdbs>
+									<tdmn bdata="4144424520566563746f72205374726f6b6520446173686573000000000000000000000000000000"/>
+									<tdgp>
+										<tdsb bdata="00000001"/>
+										<tdsn>
+											<string>-_0_/-</string>
+										</tdsn>
+										<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+									</tdgp>
+									<tdmn bdata="4144424520566563746f72205374726f6b6520546170657200000000000000000000000000000000"/>
+									<tdgp>
+										<tdsb bdata="00000001"/>
+										<tdsn>
+											<string>-_0_/-</string>
+										</tdsn>
+										<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+									</tdgp>
+									<tdmn bdata="4144424520566563746f72205374726f6b6520576176650000000000000000000000000000000000"/>
+									<tdgp>
+										<tdsb bdata="00000001"/>
+										<tdsn>
+											<string>-_0_/-</string>
+										</tdsn>
+										<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+									</tdgp>
+									<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+								</tdgp>
+								<tdmn bdata="4144424520566563746f722047726170686963202d20472d46696c6c000000000000000000000000"/>
+								<tdgp>
+									<tdsb bdata="00000001"/>
+									<tdsn>
+										<string>Gradient Fill 1</string>
+									</tdsn>
+									<tdmn bdata="4144424520566563746f722047726164205374617274205074000000000000000000000000000000"/>
+									<tdbs>
+										<tdsb bdata="00000001"/>
+										<tdsn>
+											<string>-_0_/-</string>
+										</tdsn>
+										<tdb4 bdata="db990002000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+										<cdat bdata="c06900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+									</tdbs>
+									<tdmn bdata="4144424520566563746f72204772616420456e642050740000000000000000000000000000000000"/>
+									<tdbs>
+										<tdsb bdata="00000001"/>
+										<tdsn>
+											<string>-_0_/-</string>
+										</tdsn>
+										<tdb4 bdata="db990002000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+										<cdat bdata="406900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+									</tdbs>
+									<tdmn bdata="4144424520566563746f72204772616420436f6c6f72730000000000000000000000000000000000"/>
+									<GCst>
+										<tdbs>
+											<tdsb bdata="00000001"/>
+											<tdsn>
+												<string>-_0_/-</string>
+											</tdsn>
+											<tdb4 bdata="db99000100070000ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000001000800000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+											<cdat bdata="00000000"/>
+										</tdbs>
+										<GCky>
+											<string>&lt;?xml version='1.0'?&gt;&#xA;&lt;prop.map version='4'&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Gradient Color Data&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Alpha Stops&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops List&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stop-0&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops Alpha&lt;/key&gt;&#xA;&lt;array&gt;&#xA;&lt;array.type&gt;&lt;float/&gt;&lt;/array.type&gt;&#xA;&lt;float&gt;0&lt;/float&gt;&#xA;&lt;float&gt;0.5&lt;/float&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;/array&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stop-1&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops Alpha&lt;/key&gt;&#xA;&lt;array&gt;&#xA;&lt;array.type&gt;&lt;float/&gt;&lt;/array.type&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;float&gt;0.5&lt;/float&gt;&#xA;&lt;float&gt;0.5&lt;/float&gt;&#xA;&lt;/array&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops Size&lt;/key&gt;&#xA;&lt;int type='unsigned' size='32'&gt;2&lt;/int&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Color Stops&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops List&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stop-0&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops Color&lt;/key&gt;&#xA;&lt;array&gt;&#xA;&lt;array.type&gt;&lt;float/&gt;&lt;/array.type&gt;&#xA;&lt;float&gt;0&lt;/float&gt;&#xA;&lt;float&gt;0.5&lt;/float&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;float&gt;0&lt;/float&gt;&#xA;&lt;float&gt;0&lt;/float&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;/array&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stop-1&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops Color&lt;/key&gt;&#xA;&lt;array&gt;&#xA;&lt;array.type&gt;&lt;float/&gt;&lt;/array.type&gt;&#xA;&lt;float&gt;0.5&lt;/float&gt;&#xA;&lt;float&gt;0.5&lt;/float&gt;&#xA;&lt;float&gt;0&lt;/float&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;float&gt;0&lt;/float&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;/array&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stop-2&lt;/key&gt;&#xA;&lt;prop.list&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops Color&lt;/key&gt;&#xA;&lt;array&gt;&#xA;&lt;array.type&gt;&lt;float/&gt;&lt;/array.type&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;float&gt;0.5&lt;/float&gt;&#xA;&lt;float&gt;0&lt;/float&gt;&#xA;&lt;float&gt;0&lt;/float&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;float&gt;1&lt;/float&gt;&#xA;&lt;/array&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Stops Size&lt;/key&gt;&#xA;&lt;int type='unsigned' size='32'&gt;3&lt;/int&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;prop.pair&gt;&#xA;&lt;key&gt;Gradient Colors&lt;/key&gt;&#xA;&lt;string&gt;1.0&lt;/string&gt;&#xA;&lt;/prop.pair&gt;&#xA;&lt;/prop.list&gt;&#xA;&lt;/prop.map&gt;&#xA;</string>
+										</GCky>
+									</GCst>
+									<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+								</tdgp>
+								<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+							</tdgp>
+							<tdmn bdata="4144424520566563746f72205472616e73666f726d2047726f757000000000000000000000000000"/>
+							<tdgp>
+								<tdsb bdata="00000001"/>
+								<tdsn>
+									<string>-_0_/-</string>
+								</tdsn>
+								<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+							</tdgp>
+							<tdmn bdata="4144424520566563746f72204d6174657269616c732047726f757000000000000000000000000000"/>
+							<tdgp>
+								<tdsb bdata="00000003"/>
+								<tdsn>
+									<string>-_0_/-</string>
+								</tdsn>
+								<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+							</tdgp>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="41444245205472616e73666f726d2047726f75700000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520506f736974696f6e5f3000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3100000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204f7269656e746174696f6e000000000000000000000000000000000000000000000000"/>
+						<otst>
+							<tdbs>
+								<tdsb bdata="00000003"/>
+								<tdsn>
+									<string>-_0_/-</string>
+								</tdsn>
+								<tdb4 bdata="db9900010007000000060007000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000001001800000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+								<cdat bdata="000000000000000000000000000000000000000000000000"/>
+							</tdbs>
+							<otky>
+								<otda bdata="000000000000000000000000000000000000000000000000"/>
+							</otky>
+						</otst>
+						<tdmn bdata="4144424520526f746174652058000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520526f746174652059000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520456e7669722041707065617220696e205265666c656374000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="41444245204c61796572205374796c65730000000000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000003"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520426c656e64204f7074696f6e732047726f757000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452041647620426c656e642047726f75700000000000000000000000000000000000000000"/>
+							<tdgp>
+								<tdsb bdata="00000001"/>
+								<tdsn>
+									<string>-_0_/-</string>
+								</tdsn>
+								<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+							</tdgp>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="64726f70536861646f772f656e61626c656400000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="696e6e6572536861646f772f656e61626c6564000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="6f75746572476c6f772f656e61626c65640000000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="696e6e6572476c6f772f656e61626c65640000000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="626576656c456d626f73732f656e61626c6564000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="6368726f6d6546582f656e61626c6564000000000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="736f6c696446696c6c2f656e61626c65640000000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="6772616469656e7446696c6c2f656e61626c65640000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="7061747465726e46696c6c2f656e61626c6564000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="6672616d6546582f656e61626c656400000000000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452045787472736e204f7074696f6e732047726f7570000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000003"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520426576656c20446972656374696f6e0000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db9900010001000000020000000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="41444245204d6174657269616c204f7074696f6e732047726f757000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000003"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520436173747320536861646f777300000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204c69676874205472616e736d697373696f6e0000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204163636570747320536861646f77730000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452041636365707473204c6967687473000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520536861646f7720436f6c6f720000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990004000700000002ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000101000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="406fe0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204170706561727320696e205265666c656374696f6e7300000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520416d6269656e7420436f656666696369656e7400000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="40590000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204469666675736520436f656666696369656e7400000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="40490000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452053706563756c617220436f656666696369656e74000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="40490000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245205368696e696e65737320436f656666696369656e740000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="40140000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204d6574616c20436f656666696369656e74000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="40590000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245205265666c656374696f6e20436f656666696369656e7400000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520476c6f7373696e65737320436f656666696369656e7400000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="40590000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520467265736e656c20436f656666696369656e7400000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245205472616e73706172656e637920436f656666696369656e740000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245205472616e737020526f6c6c6f6666000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520496e646578206f662052656672616374696f6e00000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="3ff0000000000000"/>
+							<tduM bdata="4000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="4144424520417564696f2047726f7570000000000000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000003"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="41444245204c61796572205365747300000000000000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000003"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+				</tdgp>
+				<Gide>
+					<gdta bdata="0000000000000000"/>
+					<list>
+						<lhd3 bdata="00d00bee000000000000000000000001000000100000000200000001000000020000000000000000000000000000000000000000"/>
+					</list>
+				</Gide>
+			</Layr>
+			<Ewst>
+				<ewin bdata="000000000322013e00000001000000000000000d0000000000000000"/>
+				<ewot bdata="00000000"/>
+			</Ewst>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000029"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<DLay>
+				<ldta bdata="0000000200000000000000010000000000000258000000000000780000025800000078000000440100000000000000000000000000000000000000000004000044656661756c74000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000020000000000000000000000000100000000000001405983060c18306200000000"/>
+				<string>Default</string>
+				<tdgp>
+					<tdsb bdata="00000001"/>
+					<tdsn>
+						<string/>
+					</tdsn>
+					<tdmn bdata="41444245205472616e73666f726d2047726f75700000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520416e63686f7220506f696e740000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4072c0000000000040690000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3100000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3200000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245205363616c65000000000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000003ff00000000000003ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520526f74617465205a000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204f70616369747900000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520456e7669722041707065617220696e205265666c656374000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452043616d657261204f7074696f6e732047726f7570000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+				</tdgp>
+				<Gide>
+					<gdta bdata="0000000000000000"/>
+					<list>
+						<lhd3 bdata="00d00bee000000000000000000000001000000100000000200000001000000020000000000000000000000000000000000000000"/>
+					</list>
+				</Gide>
+			</DLay>
+			<Ewst>
+			</Ewst>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<SLay>
+				<ldta bdata="0000000300000000000000010000000000000258000000000000780000025800000078000000440100000000000000000000000000000000000000000004000046726f6e740000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000020000000000000000000000010100000000000001405983060c18306200000000"/>
+				<string>Front</string>
+				<tdgp>
+					<tdsb bdata="00000001"/>
+					<tdsn>
+						<string/>
+					</tdsn>
+					<tdmn bdata="41444245205472616e73666f726d2047726f75700000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520416e63686f7220506f696e740000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4072c0000000000040690000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4072c000000000004069000000000000c0b3880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3100000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3200000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520526f74617465205a000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204f70616369747900000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520456e7669722041707065617220696e205265666c656374000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452043616d657261204f7074696f6e732047726f7570000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+				</tdgp>
+				<Gide>
+					<gdta bdata="0000000000000000"/>
+					<list>
+						<lhd3 bdata="00d00bee000000000000000000000001000000100000000200000001000000020000000000000000000000000000000000000000"/>
+					</list>
+				</Gide>
+			</SLay>
+			<Ewst>
+			</Ewst>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<SLay>
+				<ldta bdata="000000040000000000000001000000000000025800000000000078000002580000007800000044010000000000000000000000000000000000000000000400004c656674000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000020000000000000000000000010100000000000001405983060c18306200000000"/>
+				<string>Left</string>
+				<tdgp>
+					<tdsb bdata="00000001"/>
+					<tdsn>
+						<string/>
+					</tdsn>
+					<tdmn bdata="41444245205472616e73666f726d2047726f75700000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520416e63686f7220506f696e740000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4072c0000000000040690000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="c0b25c000000000040690000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3100000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3200000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520526f74617465205a000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204f70616369747900000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520456e7669722041707065617220696e205265666c656374000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452043616d657261204f7074696f6e732047726f7570000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+				</tdgp>
+				<Gide>
+					<gdta bdata="0000000000000000"/>
+					<list>
+						<lhd3 bdata="00d00bee000000000000000000000001000000100000000200000001000000020000000000000000000000000000000000000000"/>
+					</list>
+				</Gide>
+			</SLay>
+			<Ewst>
+			</Ewst>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<SLay>
+				<ldta bdata="00000005000000000000000100000000000002580000000000007800000258000000780000004401000000000000000000000000000000000000000000040000546f7000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000020000000000000000000000010100000000000001405983060c18306200000000"/>
+				<string>Top</string>
+				<tdgp>
+					<tdsb bdata="00000001"/>
+					<tdsn>
+						<string/>
+					</tdsn>
+					<tdmn bdata="41444245205472616e73666f726d2047726f75700000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520416e63686f7220506f696e740000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4072c0000000000040690000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4072c00000000000c0b2c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3100000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3200000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520526f74617465205a000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204f70616369747900000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520456e7669722041707065617220696e205265666c656374000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452043616d657261204f7074696f6e732047726f7570000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+				</tdgp>
+				<Gide>
+					<gdta bdata="0000000000000000"/>
+					<list>
+						<lhd3 bdata="00d00bee000000000000000000000001000000100000000200000001000000020000000000000000000000000000000000000000"/>
+					</list>
+				</Gide>
+			</SLay>
+			<Ewst>
+			</Ewst>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<SLay>
+				<ldta bdata="000000060000000000000001000000000000025800000000000078000002580000007800000044010000000000000000000000000000000000000000000400004261636b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000020000000000000000000000010100000000000001405983060c18306200000000"/>
+				<string>Back</string>
+				<tdgp>
+					<tdsb bdata="00000001"/>
+					<tdsn>
+						<string/>
+					</tdsn>
+					<tdmn bdata="41444245205472616e73666f726d2047726f75700000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520416e63686f7220506f696e740000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4072c0000000000040690000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4072c00000000000406900000000000040b3880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3100000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3200000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520526f74617465205a000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204f70616369747900000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520456e7669722041707065617220696e205265666c656374000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452043616d657261204f7074696f6e732047726f7570000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+				</tdgp>
+				<Gide>
+					<gdta bdata="0000000000000000"/>
+					<list>
+						<lhd3 bdata="00d00bee000000000000000000000001000000100000000200000001000000020000000000000000000000000000000000000000"/>
+					</list>
+				</Gide>
+			</SLay>
+			<Ewst>
+			</Ewst>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<SLay>
+				<ldta bdata="0000000700000000000000010000000000000258000000000000780000025800000078000000440100000000000000000000000000000000000000000004000052696768740000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000020000000000000000000000010100000000000001405983060c18306200000000"/>
+				<string>Right</string>
+				<tdgp>
+					<tdsb bdata="00000001"/>
+					<tdsn>
+						<string/>
+					</tdsn>
+					<tdmn bdata="41444245205472616e73666f726d2047726f75700000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520416e63686f7220506f696e740000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4072c0000000000040690000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="40b4b4000000000040690000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3100000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3200000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520526f74617465205a000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204f70616369747900000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520456e7669722041707065617220696e205265666c656374000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452043616d657261204f7074696f6e732047726f7570000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+				</tdgp>
+				<Gide>
+					<gdta bdata="0000000000000000"/>
+					<list>
+						<lhd3 bdata="00d00bee000000000000000000000001000000100000000200000001000000020000000000000000000000000000000000000000"/>
+					</list>
+				</Gide>
+			</SLay>
+			<Ewst>
+			</Ewst>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<SLay>
+				<ldta bdata="00000008000000000000000100000000000002580000000000007800000258000000780000004401000000000000000000000000000000000000000000040000426f74746f6d00000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000020000000000000000000000010100000000000001405983060c18306200000000"/>
+				<string>Bottom</string>
+				<tdgp>
+					<tdsb bdata="00000001"/>
+					<tdsn>
+						<string/>
+					</tdsn>
+					<tdmn bdata="41444245205472616e73666f726d2047726f75700000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520416e63686f7220506f696e740000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4072c0000000000040690000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4072c0000000000040b45000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3100000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3200000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520526f74617465205a000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204f70616369747900000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520456e7669722041707065617220696e205265666c656374000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452043616d657261204f7074696f6e732047726f7570000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+				</tdgp>
+				<Gide>
+					<gdta bdata="0000000000000000"/>
+					<list>
+						<lhd3 bdata="00d00bee000000000000000000000001000000100000000200000001000000020000000000000000000000000000000000000000"/>
+					</list>
+				</Gide>
+			</SLay>
+			<Ewst>
+			</Ewst>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<CLay>
+				<ldta bdata="00000009000000000000000100000000000002580000000000007800000258000000780000004401000000000000000000000000000000000000000000040000437573746f6d20566965772031000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000020000000000000000000000000100000000000001405983060c18306200000000"/>
+				<string>Custom View 1</string>
+				<tdgp>
+					<tdsb bdata="00000001"/>
+					<tdsn>
+						<string/>
+					</tdsn>
+					<tdmn bdata="41444245205472616e73666f726d2047726f75700000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520416e63686f7220506f696e740000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4072c0000000000040690000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="c080aaaaaaa788f0c083caaaaaa788f0c08a0aaaaaa788f0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3100000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3200000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245205363616c65000000000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000003ff00000000000003ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520526f74617465205a000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204f70616369747900000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520456e7669722041707065617220696e205265666c656374000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452043616d657261204f7074696f6e732047726f7570000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+				</tdgp>
+				<Gide>
+					<gdta bdata="0000000000000000"/>
+					<list>
+						<lhd3 bdata="00d00bee000000000000000000000001000000100000000200000001000000020000000000000000000000000000000000000000"/>
+					</list>
+				</Gide>
+			</CLay>
+			<Ewst>
+			</Ewst>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<CLay>
+				<ldta bdata="0000000a000000000000000100000000000002580000000000007800000258000000780000004401000000000000000000000000000000000000000000040000437573746f6d20566965772032000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000020000000000000000000000000100000000000001405983060c18306200000000"/>
+				<string>Custom View 2</string>
+				<tdgp>
+					<tdsb bdata="00000001"/>
+					<tdsn>
+						<string/>
+					</tdsn>
+					<tdmn bdata="41444245205472616e73666f726d2047726f75700000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520416e63686f7220506f696e740000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4072c0000000000040690000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4072c00000000000c083caaaaaa788f0c08a0aaaaaa788f0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3100000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3200000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245205363616c65000000000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000003ff00000000000003ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520526f74617465205a000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204f70616369747900000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520456e7669722041707065617220696e205265666c656374000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452043616d657261204f7074696f6e732047726f7570000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+				</tdgp>
+				<Gide>
+					<gdta bdata="0000000000000000"/>
+					<list>
+						<lhd3 bdata="00d00bee000000000000000000000001000000100000000200000001000000020000000000000000000000000000000000000000"/>
+					</list>
+				</Gide>
+			</CLay>
+			<Ewst>
+			</Ewst>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<CLay>
+				<ldta bdata="0000000b000000000000000100000000000002580000000000007800000258000000780000004401000000000000000000000000000000000000000000040000437573746f6d20566965772033000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000020000000000000000000000000100000000000001405983060c18306200000000"/>
+				<string>Custom View 3</string>
+				<tdgp>
+					<tdsb bdata="00000001"/>
+					<tdsn>
+						<string/>
+					</tdsn>
+					<tdmn bdata="41444245205472616e73666f726d2047726f75700000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520416e63686f7220506f696e740000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4072c0000000000040690000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000f0003ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000030300010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="4091b5555553c478c083caaaaaa788f0c08a0aaaaaa788f0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3100000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3200000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245205363616c65000000000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990003000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000003ff00000000000003ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520526f74617465205a000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000001"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204f70616369747900000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520456e7669722041707065617220696e205265666c656374000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452043616d657261204f7074696f6e732047726f7570000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+				</tdgp>
+				<Gide>
+					<gdta bdata="0000000000000000"/>
+					<list>
+						<lhd3 bdata="00d00bee000000000000000000000001000000100000000200000001000000020000000000000000000000000000000000000000"/>
+					</list>
+				</Gide>
+			</CLay>
+			<Ewst>
+			</Ewst>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<SecL>
+				<ldta bdata="0000000c0002000000000001000000000000025800000000000078000002580000007800000000870000000000000000000000000000000000000001000800004d61726b657273000000000000000000000000000000000000000000000000000000000200000000000000000000000100000000000000000000000000000000000000040000000000000000000000000100000000000000000000000000000000000000"/>
+				<string>Markers</string>
+				<tdgp>
+					<tdsb bdata="00000001"/>
+					<tdsn>
+						<string/>
+					</tdsn>
+					<tdmn bdata="41444245205472616e73666f726d2047726f75700000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000001"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520506f736974696f6e5f3000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520506f736974696f6e5f3100000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="0000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204f7269656e746174696f6e000000000000000000000000000000000000000000000000"/>
+						<otst>
+							<tdbs>
+								<tdsb bdata="00000003"/>
+								<tdsn>
+									<string>-_0_/-</string>
+								</tdsn>
+								<tdb4 bdata="db9900010007000000060007000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000001001800000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+								<cdat bdata="000000000000000000000000000000000000000000000000"/>
+							</tdbs>
+							<otky>
+								<otda bdata="000000000000000000000000000000000000000000000000"/>
+							</otky>
+						</otst>
+						<tdmn bdata="4144424520526f746174652058000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520526f746174652059000000000000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520456e7669722041707065617220696e205265666c656374000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="41444245204c61796572205374796c65730000000000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000003"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520426c656e64204f7074696f6e732047726f757000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452041647620426c656e642047726f75700000000000000000000000000000000000000000"/>
+							<tdgp>
+								<tdsb bdata="00000001"/>
+								<tdsn>
+									<string>-_0_/-</string>
+								</tdsn>
+								<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+							</tdgp>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="64726f70536861646f772f656e61626c656400000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="696e6e6572536861646f772f656e61626c6564000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="6f75746572476c6f772f656e61626c65640000000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="696e6e6572476c6f772f656e61626c65640000000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="626576656c456d626f73732f656e61626c6564000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="6368726f6d6546582f656e61626c6564000000000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="736f6c696446696c6c2f656e61626c65640000000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="6772616469656e7446696c6c2f656e61626c65640000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="7061747465726e46696c6c2f656e61626c6564000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="6672616d6546582f656e61626c656400000000000000000000000000000000000000000000000000"/>
+						<tdgp>
+							<tdsb bdata="00000002"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+						</tdgp>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452045787472736e204f7074696f6e732047726f7570000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000003"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520426576656c20446972656374696f6e0000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db9900010001000000020000000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="41444245204d6174657269616c204f7074696f6e732047726f757000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000003"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="4144424520436173747320536861646f777300000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204c69676874205472616e736d697373696f6e0000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204163636570747320536861646f77730000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452041636365707473204c6967687473000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520536861646f7720436f6c6f720000000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990004000700000002ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000101000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="406fe0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204170706561727320696e205265666c656374696f6e7300000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffff0004000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000404000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520416d6269656e7420436f656666696369656e7400000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="40590000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204469666675736520436f656666696369656e7400000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="40490000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452053706563756c617220436f656666696369656e74000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="40490000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245205368696e696e65737320436f656666696369656e740000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="40140000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245204d6574616c20436f656666696369656e74000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="40590000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245205265666c656374696f6e20436f656666696369656e7400000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520476c6f7373696e65737320436f656666696369656e7400000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="40590000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520467265736e656c20436f656666696369656e7400000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245205472616e73706172656e637920436f656666696369656e740000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="41444245205472616e737020526f6c6c6f6666000000000000000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db990001000100000001ffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="00000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="0000000000000000"/>
+							<tduM bdata="4059000000000000"/>
+						</tdbs>
+						<tdmn bdata="4144424520496e646578206f662052656672616374696f6e00000000000000000000000000000000"/>
+						<tdbs>
+							<tdsb bdata="00000003"/>
+							<tdsn>
+								<string>-_0_/-</string>
+							</tdsn>
+							<tdb4 bdata="db99000100010000ffffffff000078003f1a36e2eb1c432d3ff00000000000003ff00000000000003ff00000000000003ff00000000000000000000809000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<cdat bdata="3ff00000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+							<tdum bdata="3ff0000000000000"/>
+							<tduM bdata="4000000000000000"/>
+						</tdbs>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="4144424520417564696f2047726f7570000000000000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000003"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="41444245204c61796572205365747300000000000000000000000000000000000000000000000000"/>
+					<tdgp>
+						<tdsb bdata="00000003"/>
+						<tdsn>
+							<string>-_0_/-</string>
+						</tdsn>
+						<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+					</tdgp>
+					<tdmn bdata="414442452047726f757020456e640000000000000000000000000000000000000000000000000000"/>
+				</tdgp>
+				<Gide>
+					<gdta bdata="0000000000000000"/>
+					<list>
+						<lhd3 bdata="00d00bee000000000000000000000001000000100000000200000001000000020000000000000000000000000000000000000000"/>
+					</list>
+				</Gide>
+			</SecL>
+			<Ewst>
+			</Ewst>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<fvdv bdata="00000003"/>
+			<fiop bdata="00"/>
+			<ftts bdata="00000000"/>
+			<foac bdata="00"/>
+			<fiac bdata="00"/>
+			<fipc bdata="0000"/>
+			<fifl bdata="00000000"/>
+			<CIFO>
+				<CpS2>
+					<CsCt bdata="01000000"/>
+					<string>Untitled</string>
+					<string>en_US</string>
+				</CpS2>
+				<CapS>
+					<CsCt bdata="01000000"/>
+					<CapL bdata="00000000"/>
+					<string>Untitled</string>
+				</CapS>
+				<CPTm bdata="0000000000000001"/>
+				<CROI bdata="0000000000000000"/>
+				<CcCt bdata="00000000"/>
+			</CIFO>
+			<CIF2>
+				<CpS2>
+					<CsCt bdata="01000000"/>
+					<string>Untitled</string>
+					<string>en_US</string>
+				</CpS2>
+				<CapS>
+					<CsCt bdata="01000000"/>
+					<CapL bdata="00000000"/>
+					<string>Untitled</string>
+				</CapS>
+				<CPTm bdata="0000000000000001"/>
+				<CROI bdata="0000000000000000"/>
+				<CcCt bdata="00000000"/>
+			</CIF2>
+			<CIF3>
+				<CpS2>
+					<CsCt bdata="01000000"/>
+					<string>Untitled</string>
+					<string>en_US</string>
+				</CpS2>
+				<CapS>
+					<CsCt bdata="01000000"/>
+					<CapL bdata="00000000"/>
+					<string>Untitled</string>
+				</CapS>
+				<CPTm bdata="0000000000000001"/>
+				<CROI bdata="0000000000000000"/>
+				<CcCt bdata="00000000"/>
+			</CIF3>
+			<Gide>
+				<gdta bdata="0000000000000000"/>
+				<list>
+					<lhd3 bdata="00d00bee000000000000000000000001000000100000000200000001000000020000000000000000000000000000000000000000"/>
+				</list>
+			</Gide>
+		</Item>
+		<FEE>
+			<otln bdata="000001234000001180000011c0000011a80000110800001180000011a8000011a0000011a8000011a0000011a8000011a0000011a800001180000011a8000011a0000011a0000011a0000011a8000011a0000011a8000011a8000011a8000011a8000011a8000011a0000011a8000011a0000011a8000011e0000011a0000011a8000011a0000011a8000011a0000011a0000011a0000011a800001180000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a800001180000011a0000011a0000011a8000011a0000011a8000011a8000011a8000011a8000011a8000011a0000011a8000011a0000011a8000011a0000011a8000011a0000011a800001180000011a0000011a8000011a0000011a0000011a8000011a8000011a8000011a0000011a8000011c0000011a8000011a0000011a0000011a0000011a0000011a8000011a0000011a8000011a8000011a8000011a8000011a8000011a0000011a8000011a0000011a8000011e0000011e0000011a800001180000011a0000011a8000011a0000011a8000011a0000011a8000011a0000011a8000011a0000011a8000011a0000011a8000011a0000011a800001180000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011880000118800001180000011a0000011a8000011a0000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a0000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a0000011a8000011a0000011a8000011a800001188000011a0000011a8000011a0000011a8000011a0000011a8000011a0000011a800001188000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a8000011a800001188000011a0000011a800001180000011a00000448800001108000011"/>
+			<seq bdata="000000000000000000000000017a0000000000000000000002580de1200002ce200000000000000000000000000100000000000002870000000000000003000000010000000000000000"/>
+			<LSIf>
+				<ACsi bdata="00000000000000000000000000000000000000000000000000090044000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000500100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000006001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000070021000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000400f5000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000800c8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c00d3000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000a008c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000d0075000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000b002f0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000014006e000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000e0046000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000f0046000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000001000460000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000011003d00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000120010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000001300c80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000003001e000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+			</LSIf>
+			<ppSn>
+				<string>150.000000000</string>
+			</ppSn>
+		</FEE>
+		<fvdv bdata="00000003"/>
+		<fiop bdata="01"/>
+		<ftts bdata="0000009b"/>
+		<foac bdata="01"/>
+		<fots bdata="000b"/>
+		<fott bdata="41452054696d656c696e65"/>
+		<fovc bdata="0001"/>
+		<fovi bdata="00000000"/>
+		<fiac bdata="01"/>
+		<fits bdata="000e"/>
+		<fitt bdata="414520436f6d706f736974696f6e"/>
+		<fivc bdata="0001"/>
+		<fivi bdata="00000000"/>
+		<fipc bdata="0001"/>
+		<fidi bdata="00000000"/>
+		<fipl bdata="0000"/>
+		<fmpl bdata="0000"/>
+		<fimr bdata="0000"/>
+		<fips bdata="00000000000000000000000008e0057f0000000000000005000000aa0000007f80ff0000ffff00ff0000000000000000000000000000000000050100ffffffff010000000000fdff3fe200000000000000000000000100000024000000000000"/>
+		<fips bdata="00000000000000000000000008e0057f0000000000000005ffff8001ffff800180ff0000ffff00ff0000000000000000000000000000000000050100ffffffff010000000002ffff3ff000000000000000000000000101000024000000000000"/>
+		<fips bdata="00000000000000000000000008e0057f0000000000000005ffff8001ffff800180ff0000ffff00ff0000000000000000000000000000000000050100ffffffff010000000002ffff3ff000000000000000000000000101000024000000000000"/>
+		<fips bdata="00000000000000000000000008e0057f0000000000000005ffff8001ffff800180ff0000ffff00ff0000000000000000000000000000000000050100ffffffff010000000002ffff3ff000000000000000000000000101000024000000000000"/>
+		<fifl bdata="00000000"/>
+	</Fold>
+	<wsns bdata="0024"/>
+	<wsnm bdata="45007300730065006e007400690061006c00200047007200610070006800690063007300"/>
+	<string>Essential Graphics</string>
+	<fcid bdata="00000001"/>
+	<oacc bdata="0000"/>
+	<LSIf>
+		<AFsi bdata="0006000000000000000000000000000000000000000000000005001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000040096000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000a00150000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000006004d00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000070030000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000e0032000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000f00530000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010005300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080053000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001100530000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000012005300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000130053000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000d004d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000c0040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000900fa000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000b00320000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000014004000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+	</LSIf>
+	<LRdr>
+		<Rhed bdata="00010002000000000000000001b209ec00000001"/>
+		<Rout bdata="00000000"/>
+		<list>
+			<lhd3 bdata="00d00bee000000000000000000000001000008c60000000100000001000000010000000000000000000000000000000000000000"/>
+		</list>
+		<LItm>
+		</LItm>
+		<LSIf>
+			<ARsi bdata="000000000000000000000000000000000000000000000000000500100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000006004400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000070015000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000800190000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000004006200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000090064000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000a0082000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000b0082000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000d005a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000c004e0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+		</LSIf>
+	</LRdr>
+	<PTRE>
+		<ftwd bdata="0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"/>
+	</PTRE>
+</AfterEffectsProject>
