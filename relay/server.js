@@ -37,9 +37,11 @@ function safePng(name) {
 
 function createRelay({ port = DEFAULT_PORT, host = '127.0.0.1', version = '', log = console.log, onEvent = () => {} } = {}) {
   let latest = null; // { payload, at, pulledAt }
+  let update = null; // newer Ascend release, set by the app: { version, url }
 
   function summary() {
     const base = { ok: true, app: 'hb-bridge', version };
+    if (update) base.update = update; // the panels show an "Update" link
     if (!latest) return Object.assign(base, { has: false });
     const p = latest.payload;
     const layers = p.layers || [];
@@ -154,6 +156,9 @@ function createRelay({ port = DEFAULT_PORT, host = '127.0.0.1', version = '', lo
   return {
     port,
     status: summary,
+    setUpdate: (u) => {
+      update = u ? { version: u.version, url: u.page || u.url } : null;
+    },
     start: () =>
       new Promise((resolve, reject) => {
         server.once('error', reject);

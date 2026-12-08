@@ -8,4 +8,5 @@ contextBridge.exposeInMainWorld('hb', {
   window: (action) => ipcRenderer.invoke('window', String(action)),
   openUrl: (url) => ipcRenderer.invoke('open-url', String(url)),
   onEvent: (cb) => ipcRenderer.on('event', (e, data) => cb(data)),
+  onUpdate: (cb) => ipcRenderer.on('update', (e, data) => cb(data)),
 });

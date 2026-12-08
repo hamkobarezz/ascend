@@ -1,7 +1,8 @@
 // Ascend desktop app: lives in the tray / menu bar, runs the relay the plugins talk to,
 // installs and updates the plugins, and (optionally) starts at login.
 
-const { app, BrowserWindow, Tray, Menu, ipcMain, shell, nativeImage } = require('electron');
+const { app, BrowserWindow, Tray, Menu, ipcMain, shell, nativeImage, Notification } = require('electron');
+const updates = require('./updates');
 const fs = require('fs');
 const path = require('path');
 const { createRelay, DEFAULT_PORT, PORTS } = require('../relay/server');
@@ -158,11 +159,40 @@ function lastLine() {
   return `${l.source} sent: ${l.name}`;
 }
 
+// ---------------------------------------------------------------- update check
+// Every launch and every 6 hours: is there a newer release on GitHub? If so, tell the window, the
+// tray, the plugin panels (through the relay) and, once per version, a system notification.
+
+let update = null; // { version, url, page, notes }
+
+async function checkForUpdates() {
+  try {
+    update = await updates.checkForUpdate(VERSION);
+  } catch (e) {
+    return; // offline or GitHub unreachable: try again later
+  }
+  if (relay && relay.setUpdate) relay.setUpdate(update);
+  send('update', update);
+  updateTray();
+  if (update && settings.notifiedVersion !== update.version && Notification.isSupported()) {
+    const n = new Notification({
+      title: `Ascend ${update.version} is available`,
+      body: `You have ${VERSION}. Click to download the update.`,
+      icon: path.join(__dirname, 'assets', 'icon.png'),
+    });
+    n.on('click', () => shell.openExternal(update.url));
+    n.show();
+    settings.notifiedVersion = update.version;
+    saveSettings();
+  }
+}
+
 function updateTray() {
   if (!tray) return;
   tray.setToolTip(`Ascend · ${relayState.running ? 'running' : 'relay stopped'} · ${lastLine()}`);
   tray.setContextMenu(
     Menu.buildFromTemplate([
+      ...(update ? [{ label: `Download Ascend ${update.version}`, click: () => shell.openExternal(update.url) }, { type: 'separator' }] : []),
       { label: relayState.running ? 'Ascend is running' : 'Relay stopped', enabled: false },
       { label: lastLine(), enabled: false },
       { type: 'separator' },
@@ -202,6 +232,7 @@ ipcMain.handle('state', () => ({
   firstRun: !settings.firstRunDone,
   openAtLogin: app.getLoginItemSettings().openAtLogin,
   apps: installers.detect(resources()),
+  update,
 }));
 ipcMain.handle('set-login', (e, on) => {
   setLogin(on);
@@ -217,7 +248,7 @@ ipcMain.handle('window', (e, action) => {
   if (action === 'quit') quit();
 });
 ipcMain.handle('open-url', (e, url) => {
-  if (/^https:\/\/hamkobarezz\.com/.test(url)) shell.openExternal(url);
+  if (/^https:\/\/hamkobarezz\.com/.test(url) || url.startsWith('https://github.com/' + updates.REPO + '/')) shell.openExternal(url);
 });
 
 // Figma can't be installed from outside Figma: copy the plugin somewhere stable and show it.
@@ -256,6 +287,9 @@ app.whenReady().then(async () => {
     const updated = installers.autoUpdate(resources());
     if (updated.length) settings.lastUpdate = { at: Date.now(), updated };
   } catch (e) {}
+
+  checkForUpdates();
+  setInterval(checkForUpdates, 6 * 60 * 60 * 1000);
 
   const atLogin = process.argv.includes('--hidden') || app.getLoginItemSettings().wasOpenedAtLogin;
   if (!atLogin || !settings.firstRunDone || !relayState.running) showWindow();

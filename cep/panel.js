@@ -126,6 +126,19 @@
       relay = null;
       setLive(false);
     }
+    showUpdate(relay && relay.update);
+  }
+
+  // A newer Ascend release (the app checks GitHub and reports it here): link to the download.
+  function showUpdate(u) {
+    const a = $('update');
+    a.hidden = !u;
+    if (!u) return;
+    a.textContent = 'Update v' + u.version + ' →';
+    a.title = 'A new version of Ascend is available';
+    a.onclick = () => {
+      try { window.cep.util.openURLInDefaultBrowser(u.url); } catch (e) {}
+    };
   }
 
   $('ver').textContent = 'v' + VERSION;
@@ -166,13 +179,7 @@
     $('hint').textContent = isOn('optAuto') ? 'Auto-pull on' : has && !relay.pulled ? 'Ready to pull' : 'Ascend';
   }
 
-  async function refreshAEInfo() {
-    const info = await evalHost('AscendAE.info');
-    if (!info.ok) return;
-    const opt = $('optActive');
-    opt.disabled = !info.comp;
-    $('optActiveSub').textContent = info.comp ? 'Builds into “' + info.comp + '”' : 'No comp open, makes a new one';
-  }
+  async function refreshAEInfo() {}
 
   // auto: started by a new send (see maybeAutoPull). It never opens a folder dialog, claims the
   // payload once (the app refuses a second auto-pull) and stays quiet if someone else got it first.
@@ -314,16 +321,23 @@
   if (IS_AE) {
     $('ae').hidden = false;
     $('pull').onclick = () => pull(false);
-    // Auto-pull is on unless the user turned it off (remembered per machine).
-    const auto = localStorage.getItem('ascend.autoPull') !== 'off';
-    $('optAuto').classList.toggle('on', auto);
-    $('optAuto').setAttribute('aria-checked', String(auto));
-    switchOpt($('optAuto'), () => {
-      localStorage.setItem('ascend.autoPull', isOn('optAuto') ? 'on' : 'off');
-      renderAE();
+    // Settings (gear): all on by default so Send just works; each is remembered per machine.
+    [['optAuto', 'ascend.autoPull'], ['optActive', 'ascend.intoOpenComp'], ['optGroups', 'ascend.groupsAsNulls']].forEach(([id, key]) => {
+      const on = localStorage.getItem(key) !== 'off';
+      $(id).classList.toggle('on', on);
+      $(id).setAttribute('aria-checked', String(on));
+      switchOpt($(id), () => {
+        localStorage.setItem(key, isOn(id) ? 'on' : 'off');
+        renderAE();
+      });
     });
-    switchOpt($('optActive'));
-    switchOpt($('optGroups'));
+    const showSettings = (open) => {
+      $('settings').hidden = !open;
+      $('ae').hidden = open;
+    };
+    $('gear').hidden = false;
+    $('gear').onclick = () => showSettings($('settings').hidden);
+    $('back').onclick = () => showSettings(false);
   } else {
     $('ai').hidden = false;
     $('send').onclick = () => send('layers');

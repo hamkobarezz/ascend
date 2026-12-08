@@ -82,7 +82,7 @@
     } else {
       $('step').textContent = 'Step 2 of 2 · All set';
       $('title').textContent = 'You’re all set.';
-      $('lead').innerHTML = 'Send from <b>Illustrator</b>, <b>Photoshop</b> or <b>Figma</b>, then click Pull in <b>After Effects</b>.';
+      $('lead').innerHTML = 'Click Send in <b>Illustrator</b>, <b>Photoshop</b> or <b>Figma</b>. It builds in <b>After Effects</b> on its own.';
       cta.hidden = true;
     }
   }
@@ -130,11 +130,22 @@
     $('welcome').hidden = !state.firstRun;
   }
 
+  // Newer version on GitHub: banner at the top of the window, opens the installer download.
+  function renderUpdate(u) {
+    const el = $('update');
+    el.hidden = !u;
+    if (!u) return;
+    $('updateTitle').textContent = `Ascend ${u.version} is available`;
+    $('updateSub').textContent = `You have ${state ? state.version : 'an older version'}. Click to download.`;
+    el.onclick = () => api.openUrl(u.url);
+  }
+
   function render() {
     renderTop();
     renderApps();
     renderLast();
     renderLogin();
+    renderUpdate(state.update);
   }
 
   async function refresh() {
@@ -198,6 +209,7 @@
     state.openAtLogin = await api.setLogin(on);
     state.firstRun = false;
     renderLogin();
+    renderUpdate(state.update);
   }
 
   $('cta').onclick = installAll;
@@ -209,6 +221,7 @@
   $('close').onclick = () => api.window('hide');
   $('quit').onclick = () => api.window('quit');
 
+  if (api.onUpdate) api.onUpdate((u) => { if (state) state.update = u; renderUpdate(u); });
   api.onEvent((ev) => {
     if (!state) return;
     state.last = ev;

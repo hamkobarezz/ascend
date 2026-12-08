@@ -93,6 +93,14 @@
   .toast.show { animation: rise .35s var(--ease); }
   @keyframes rise { from { transform: translateY(100%); } }
 
+  .gear { margin-left: auto; margin-right: 10px; width: 26px; height: 26px; display: grid; place-items: center; border: 0; background: none; color: var(--mute); padding: 0; }
+  .gear:hover { color: var(--paper); }
+  .gear svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .gear + .live { margin-left: 0; }
+  .back { border: 0; background: none; padding: 0 0 14px; color: var(--mute); cursor: pointer; }
+  .back:hover { color: var(--paper); }
+  .upd { color: var(--accent); cursor: pointer; text-decoration: none; }
+  .upd:hover { color: var(--paper); }
   footer { flex: none; display: flex; justify-content: space-between; padding: 10px 16px; border-top: 1px solid var(--line); }
 
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
@@ -102,6 +110,7 @@
 <header>
   <svg class="mark" viewBox="0 0 368 268" aria-hidden="true"><path d="M0 268 L132 80 L196 164 L264 52 L368 268 Z" fill="#efead8" /><circle cx="56" cy="28" r="28" fill="#ff5a1f" /></svg>
   <span class="logo">ascend</span>
+  <button class="gear" id="gear" title="Settings" aria-label="Settings" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3h0a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8v0a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z" /></svg></button>
   <span class="live k" id="live"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span id="liveText">…</span></span>
 </header>
 
@@ -115,10 +124,15 @@
     </div>
     <button class="cta in" id="pull" style="--d:2" disabled><span id="pullText">Pull into After Effects</span><span class="arr">→</span></button>
 
-    <div class="opts in" style="--d:3">
-      <div class="k">Options</div>
+  </section>
+
+  <!-- After Effects settings (gear). Everything is on by default, so Send just works. -->
+  <section id="settings" hidden>
+    <button class="back k" id="back"><span aria-hidden="true">←</span> Back</button>
+    <div class="step quiet">Settings</div>
+    <div class="opts" style="margin-top:10px">
       <button class="opt on" id="optAuto" role="switch" aria-checked="true"><span class="t"><b>Auto-pull</b><small>Builds as soon as you click Send</small></span><span class="switch"></span></button>
-      <button class="opt" id="optActive" role="switch" aria-checked="false"><span class="t"><b>Into the open comp</b><small id="optActiveSub">Otherwise makes a new comp</small></span><span class="switch"></span></button>
+      <button class="opt on" id="optActive" role="switch" aria-checked="true"><span class="t"><b>Into the open comp</b><small>Builds into the comp you have open</small></span><span class="switch"></span></button>
       <button class="opt on" id="optGroups" role="switch" aria-checked="true"><span class="t"><b>Groups as null layers</b><small>Keeps the layer hierarchy</small></span><span class="switch"></span></button>
     </div>
   </section>
@@ -146,7 +160,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden><span id="toastText"></span><button id="toastX" aria-label="Dismiss">×</button></div>
 
-<footer class="k"><span id="hint">Ascend</span><span id="ver"></span></footer>
+<footer class="k"><span id="hint">Ascend</span><a id="update" class="upd" hidden></a><span id="ver"></span></footer>
 
 <script src="panel.js"></script>
 </body>
