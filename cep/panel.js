@@ -256,9 +256,6 @@
       $('aiName').textContent = doc.artboard;
       $('aiMeta').textContent = `${doc.width}×${doc.height} · ${sel ? plural(sel, 'object') + ' selected' : 'whole artboard'}`;
     }
-    const optSel = $('optSel');
-    optSel.disabled = !(has && doc.selection);
-    $('optSelSub').textContent = has && doc.selection ? `Only the ${plural(doc.selection, 'selected object')}` : 'Select something first';
     if (!sending) {
       $('send').disabled = !has || !online;
       $('comps').disabled = !has || !online;
@@ -283,9 +280,12 @@
     else $('sendText').innerHTML = '<span class="dots">Exporting</span>';
     try {
       await app('/status').catch(() => { throw new Error(OFFLINE); });
+      // Automatic: something selected sends just the selection, nothing selected sends the artboard.
+      await refreshAIInfo();
+      const selectionOnly = !!(doc && doc.selection);
       const res = kind === 'comps'
         ? await evalHost('AscendAI.comps')
-        : await evalHost('AscendAI.exportLayers', scale, isOn('optSel'), isOn('optFlat'));
+        : await evalHost('AscendAI.exportLayers', scale, selectionOnly, isOn('optFlat'));
       if (!res.ok) throw new Error(res.error);
       if (kind !== 'comps') $('sendText').innerHTML = '<span class="dots">Sending</span>';
       const body = fs.readFileSync(res.file, 'utf8');
@@ -320,6 +320,7 @@
 
   if (IS_AE) {
     $('ae').hidden = false;
+    $('aeOpts').hidden = false;
     $('pull').onclick = () => pull(false);
     // Settings (gear): all on by default so Send just works; each is remembered per machine.
     [['optAuto', 'ascend.autoPull'], ['optActive', 'ascend.intoOpenComp'], ['optGroups', 'ascend.groupsAsNulls']].forEach(([id, key]) => {
@@ -331,26 +332,39 @@
         renderAE();
       });
     });
-    const showSettings = (open) => {
-      $('settings').hidden = !open;
-      $('ae').hidden = open;
-    };
-    $('gear').hidden = false;
-    $('gear').onclick = () => showSettings($('settings').hidden);
-    $('back').onclick = () => showSettings(false);
+
   } else {
     $('ai').hidden = false;
     $('send').onclick = () => send('layers');
     $('comps').onclick = () => send('comps');
-    switchOpt($('optSel'));
-    switchOpt($('optFlat'));
+    $('aiOpts').hidden = false;
+    // Settings: Flatten (off by default) and PNG scale (2x), remembered per machine.
+    const flat = localStorage.getItem('ascend.flatten') === 'on';
+    $('optFlat').classList.toggle('on', flat);
+    $('optFlat').setAttribute('aria-checked', String(flat));
+    switchOpt($('optFlat'), () => localStorage.setItem('ascend.flatten', isOn('optFlat') ? 'on' : 'off'));
+    const pickScale = (v) => {
+      scale = v;
+      $('scale').querySelectorAll('button').forEach((x) => x.classList.toggle('on', +x.dataset.v === v));
+    };
+    pickScale(+localStorage.getItem('ascend.pngScale') || 2);
     $('scale').querySelectorAll('button').forEach((b) => {
       b.onclick = () => {
-        scale = +b.dataset.v;
-        $('scale').querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b));
+        pickScale(+b.dataset.v);
+        localStorage.setItem('ascend.pngScale', String(scale));
       };
     });
   }
+  // Gear: the settings screen for whichever app this panel is in.
+  const mainView = IS_AE ? 'ae' : 'ai';
+  const showSettings = (open) => {
+    $('settings').hidden = !open;
+    $(mainView).hidden = open;
+  };
+  $('gear').hidden = false;
+  $('gear').onclick = () => showSettings($('settings').hidden);
+  $('back').onclick = () => showSettings(false);
+
   tick();
   setInterval(() => !pulling && !sending && tick(), IS_AE ? 1000 : 2000);
   window.addEventListener('focus', () => !pulling && !sending && tick());

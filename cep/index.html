@@ -126,14 +126,20 @@
 
   </section>
 
-  <!-- After Effects settings (gear). Everything is on by default, so Send just works. -->
+  <!-- Settings (gear): After Effects or Illustrator options, whichever app this panel is in. -->
   <section id="settings" hidden>
     <button class="back k" id="back"><span aria-hidden="true">←</span> Back</button>
     <div class="step quiet">Settings</div>
-    <div class="opts" style="margin-top:10px">
+    <div class="opts" id="aeOpts" style="margin-top:10px" hidden>
       <button class="opt on" id="optAuto" role="switch" aria-checked="true"><span class="t"><b>Auto-pull</b><small>Builds as soon as you click Send</small></span><span class="switch"></span></button>
       <button class="opt on" id="optActive" role="switch" aria-checked="true"><span class="t"><b>Into the open comp</b><small>Builds into the comp you have open</small></span><span class="switch"></span></button>
       <button class="opt on" id="optGroups" role="switch" aria-checked="true"><span class="t"><b>Groups as null layers</b><small>Keeps the layer hierarchy</small></span><span class="switch"></span></button>
+    </div>
+    <div class="opts" id="aiOpts" style="margin-top:10px" hidden>
+      <button class="opt" id="optFlat" role="switch" aria-checked="false"><span class="t"><b>Flatten everything</b><small>Every object becomes a PNG</small></span><span class="switch"></span></button>
+      <div class="opt" style="cursor:default"><span class="t"><b>PNG scale</b><small>For images and effects</small></span>
+        <span class="seg" id="scale"><button data-v="1">1x</button><button data-v="2" class="on">2x</button><button data-v="3">3x</button><button data-v="4">4x</button></span>
+      </div>
     </div>
   </section>
 
@@ -147,14 +153,6 @@
     <button class="cta in" id="send" style="--d:2" disabled><span id="sendText">Send to After Effects</span><span class="arr">→</span></button>
     <button class="ghost in" id="comps" style="--d:3" disabled>Make comp</button>
 
-    <div class="opts in" style="--d:4">
-      <div class="k">Options</div>
-      <button class="opt" id="optSel" role="switch" aria-checked="false"><span class="t"><b>Selected objects only</b><small id="optSelSub">Select something first</small></span><span class="switch"></span></button>
-      <button class="opt" id="optFlat" role="switch" aria-checked="false"><span class="t"><b>Flatten everything</b><small>Every object becomes a PNG</small></span><span class="switch"></span></button>
-      <div class="opt" style="cursor:default"><span class="t"><b>PNG scale</b><small>For gradients, effects, images</small></span>
-        <span class="seg" id="scale"><button data-v="1">1x</button><button data-v="2" class="on">2x</button><button data-v="3">3x</button><button data-v="4">4x</button></span>
-      </div>
-    </div>
   </section>
 </main>
 
