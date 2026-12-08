@@ -200,7 +200,7 @@ function updateTray() {
       {
         label: 'Open at login',
         type: 'checkbox',
-        checked: app.getLoginItemSettings().openAtLogin,
+        checked: loginItem().openAtLogin,
         click: (item) => setLogin(item.checked),
       },
       { type: 'separator' },
@@ -209,8 +209,14 @@ function updateTray() {
   );
 }
 
+// Windows only reports the login item as on when it's read with the same args it was saved with.
+const LOGIN_ARGS = ['--hidden'];
+function loginItem() {
+  return app.getLoginItemSettings({ args: LOGIN_ARGS });
+}
+
 function setLogin(on) {
-  app.setLoginItemSettings({ openAtLogin: !!on, openAsHidden: true, args: ['--hidden'] });
+  app.setLoginItemSettings({ openAtLogin: !!on, openAsHidden: true, args: LOGIN_ARGS });
   settings.firstRunDone = true;
   saveSettings();
   updateTray();
@@ -230,13 +236,13 @@ ipcMain.handle('state', () => ({
   relay: relayState,
   last: settings.last,
   firstRun: !settings.firstRunDone,
-  openAtLogin: app.getLoginItemSettings().openAtLogin,
+  openAtLogin: loginItem().openAtLogin,
   apps: installers.detect(resources()),
   update,
 }));
 ipcMain.handle('set-login', (e, on) => {
   setLogin(on);
-  return app.getLoginItemSettings().openAtLogin;
+  return loginItem().openAtLogin;
 });
 ipcMain.handle('install', (e, id) => {
   if (id === 'figma') return setupFigma();
@@ -291,6 +297,6 @@ app.whenReady().then(async () => {
   checkForUpdates();
   setInterval(checkForUpdates, 6 * 60 * 60 * 1000);
 
-  const atLogin = process.argv.includes('--hidden') || app.getLoginItemSettings().wasOpenedAtLogin;
+  const atLogin = process.argv.includes('--hidden') || loginItem().wasOpenedAtLogin;
   if (!atLogin || !settings.firstRunDone || !relayState.running) showWindow();
 });
