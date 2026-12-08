@@ -22,13 +22,35 @@
     appBase = null;
     throw new Error("Ascend isn't running");
   }
-  const VERSION = '0.4.0';
+  const VERSION = '0.5.0';
   const $ = (id) => document.getElementById(id);
   const cep = window.__adobe_cep__;
   const nodeRequire = typeof require === 'function' ? require : window.cep_node && window.cep_node.require;
   const fs = nodeRequire('fs');
   const path = nodeRequire('path');
   const os = nodeRequire('os');
+  // This panel's folder (file URL -> path), for gradient-aepx.js and its template.
+  const EXT_DIR = path.dirname(decodeURIComponent(new URL(location.href).pathname).replace(/^\/([A-Za-z]:)/, '$1'));
+  const gradients = nodeRequire(path.join(EXT_DIR, 'gradient-aepx.js'));
+
+  // Live gradients: for each shape with a gradient fill or stroke, write a copy of the gradient
+  // template with its colours (scripts can't set them); host/ae.jsx imports it. Returns { layerId: file }.
+  function writeGradientProjects(data) {
+    const out = {};
+    const isGrad = (p) => p && p.type === 'gradient';
+    (data.layers || []).forEach((L, i) => {
+      if (L.type !== 'shape') return;
+      const fill = (L.fills || []).find(isGrad);
+      const stroke = (L.strokes || (L.stroke ? [L.stroke] : [])).find(isGrad);
+      if (!fill && !stroke) return;
+      const file = path.join(os.tmpdir(), `ascend-gradient-${i}.aepx`);
+      try {
+        gradients.writeGradientProject(file, stroke || null, fill || null);
+        out[L.id] = file;
+      } catch (e) {}
+    });
+    return out;
+  }
 
   const host = (() => {
     try { return JSON.parse(cep.getHostEnvironment()).appName; } catch (e) { return 'AEFT'; }
@@ -178,7 +200,9 @@
       const file = path.join(os.tmpdir(), 'ascend-pull.json');
       fs.writeFileSync(file, body, 'utf8');
       $('pullText').innerHTML = '<span class="dots">Building</span>';
-      const res = await evalHost('AscendAE.buildFile', file, dir, isOn('optActive'), isOn('optGroups'));
+      let grads = {};
+      try { grads = writeGradientProjects(JSON.parse(body)); } catch (e) {}
+      const res = await evalHost('AscendAE.buildFile', file, dir, isOn('optActive'), isOn('optGroups'), grads);
       if (!res.ok) throw new Error(res.error);
       if (res.kind === 'comps') {
         toast(`Made ${plural(res.comps.length, 'comp')}: ${res.comps.join(', ')}`, true);

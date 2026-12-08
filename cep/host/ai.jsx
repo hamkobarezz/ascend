@@ -160,13 +160,36 @@
             return { v: v, i: ins, o: outs, c: p.closed };
         }
 
+        // Linear / radial GradientColor -> live After Effects gradient, with its handles in layer space
+        // (pixels from the shape's center). origin/angle/length describe the gradient line on the page.
+        function gradientPaint(c, cx, cy) {
+            if (!c || c.typename !== "GradientColor") return null;
+            var gr = c.gradient, stops = [], alphas = [];
+            for (var i = 0; i < gr.gradientStops.length; i++) {
+                var st = gr.gradientStops[i], cc = col(st.color) || { r: 0, g: 0, b: 0 };
+                var pos = st.rampPoint / 100, mid = (st.midPoint === undefined ? 50 : st.midPoint) / 100;
+                stops.push({ pos: pos, mid: mid, r: cc.r, g: cc.g, b: cc.b });
+                alphas.push({ pos: pos, mid: mid, a: (st.opacity === undefined ? 100 : st.opacity) / 100 });
+            }
+            var o = c.origin, ang = (c.angle || 0) * Math.PI / 180, len = c.length || 0;
+            return {
+                type: "gradient", kind: gr.type == GradientType.RADIAL ? "radial" : "linear", opacity: 1,
+                from: [X(o[0]) - cx, Y(o[1]) - cy],
+                to: [X(o[0] + len * Math.cos(ang)) - cx, Y(o[1] + len * Math.sin(ang)) - cy],
+                stops: stops, alphas: alphas
+            };
+        }
+
         function shape(item, paths, style, scope, parentOp) {
             var fill = style.filled ? col(style.fillColor) : null;
             var strokeCol = style.stroked && style.strokeWidth > 0 ? col(style.strokeColor) : null;
-            if (fill === false || strokeCol === false) return raster(item, scope, parentOp, "gradient or pattern");
-            if (!fill && !strokeCol && !scope.matteSource) return;
             var gb = item.geometricBounds;
             var cx = X((gb[0] + gb[2]) / 2), cy = Y((gb[1] + gb[3]) / 2);
+            // Gradients come through live; patterns still need a PNG.
+            if (fill === false) fill = gradientPaint(style.fillColor, cx, cy) || false;
+            if (strokeCol === false) strokeCol = gradientPaint(style.strokeColor, cx, cy) || false;
+            if (fill === false || strokeCol === false) return raster(item, scope, parentOp, "pattern");
+            if (!fill && !strokeCol && !scope.matteSource) return;
             var list = [];
             for (var k = 0; k < paths.length; k++) if (paths[k].pathPoints.length > 1) list.push(aePath(paths[k], cx, cy));
             if (!list.length) return;
@@ -174,7 +197,8 @@
             if (strokeCol) {
                 var cap = style.strokeCap == StrokeCap.ROUNDENDCAP ? "ROUND" : style.strokeCap == StrokeCap.PROJECTINGENDCAP ? "SQUARE" : "NONE";
                 var join = style.strokeJoin == StrokeJoin.ROUNDENDJOIN ? "ROUND" : style.strokeJoin == StrokeJoin.BEVELENDJOIN ? "BEVEL" : "MITER";
-                stroke = { r: strokeCol.r, g: strokeCol.g, b: strokeCol.b, a: 1, width: style.strokeWidth, align: "CENTER", cap: cap, join: join, miter: style.strokeMiterLimit };
+                stroke = strokeCol.type === "gradient" ? strokeCol : { r: strokeCol.r, g: strokeCol.g, b: strokeCol.b, a: 1 };
+                stroke.width = style.strokeWidth; stroke.align = "CENTER"; stroke.cap = cap; stroke.join = join; stroke.miter = style.strokeMiterLimit;
                 var dashes = style.strokeDashes;
                 if (dashes && dashes.length) {
                     stroke.dashes = [];
@@ -188,7 +212,7 @@
                 blend: blendOf(item),
                 x: cx, y: cy, rotation: 0, w: gb[2] - gb[0], h: gb[1] - gb[3],
                 geom: { kind: "path", detect: true, evenOdd: !!style.evenodd, paths: list },
-                fills: fill ? [{ r: fill.r, g: fill.g, b: fill.b, a: 1 }] : [],
+                fills: fill ? [fill.type === "gradient" ? fill : { r: fill.r, g: fill.g, b: fill.b, a: 1 }] : [],
                 strokes: stroke ? [stroke] : [],
                 stroke: stroke
             }, scope);

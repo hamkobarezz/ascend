@@ -28,7 +28,8 @@ Figma / Photoshop / Illustrator ──Send──▶  Ascend app (tray / menu bar
 | Groups, frames, layers with 2+ items | **Null layers** with children parented (single objects get no null) |
 | Figma masks, Photoshop clipping masks, Illustrator clipping groups | **Track mattes** |
 | Opacity, blend modes, rotation, flips, names, stacking order | The same on the AE layer |
-| Gradients, images, smart objects, pixel layers, layer styles (when set to Flatten), layer masks | Trimmed PNG at the exact spot, saved in `./Ascend` next to the `.aep` |
+| Linear and radial gradients on shapes (Figma, Illustrator), fills and strokes | **Live Gradient Fill / Gradient Stroke** with every color and opacity stop, direction and type editable |
+| Images, smart objects, pixel layers, layer styles (when set to Flatten), layer masks, Photoshop gradients, angular/diamond gradients | Trimmed PNG at the exact spot, saved in `./Ascend` next to the `.aep` |
 
 **Make comp** (Photoshop, Illustrator): sends only artboard sizes. After Effects then creates one empty comp per artboard (or one for the Photoshop canvas), with the same name and pixel size.
 
@@ -51,7 +52,7 @@ To try it without installing, run `npm start`. Plugin source folders: `cep/` (Af
 **App signing:** the app installers are unsigned. Windows SmartScreen will show "More info → Run anyway" on first install. On Mac, the first launch needs right-click → **Open**. To remove those warnings you need a code-signing certificate (Windows) and an Apple Developer ID with notarization (Mac). electron-builder picks both up from environment variables.
 
 ## Known limits
-- **Gradients** arrive as PNGs. After Effects scripting can't set gradient colors (Adobe lists it as a missing feature), so live gradients need a template-based workaround that's still in progress.
+- **Gradients:** linear and radial gradients from Figma and Illustrator arrive as live After Effects gradients (scripts can't set gradient colors, so Ascend writes them into a small template project that After Effects imports). Still PNG: Photoshop gradients, Figma angular/diamond gradients and gradient-filled text. A shape gets one live gradient fill and one live gradient stroke; extra gradient layers on the same shape use their first color. Inside/outside strokes on gradient shapes are drawn centered.
 - **Nested masks** (a mask inside an already-masked group) are flattened to a PNG. Single masks and clipping groups become track mattes.
 - **Dashes:** After Effects allows 3 dash/gap pairs; longer patterns keep the first 3.
 - **Photoshop adjustment layers** aren't transferred yet. **Illustrator live effects** (drop shadows, warps…) aren't readable by scripts, so those objects are flattened to PNG.

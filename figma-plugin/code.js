@@ -156,14 +156,17 @@ function rasterReason(node, opts, scope) {
   const hasMask = Array.isArray(node.children) && node.type !== 'BOOLEAN_OPERATION' && node.children.some((c) => c.isMask);
   if (hasMask && scope.matte !== undefined) return 'nested mask'; // AE allows one matte per layer
   if (isContainer(node)) return null; // container fills are handled as a background layer
+  // Solid, linear and radial paints become native After Effects fills/strokes (gradients live);
+  // images and angular/diamond gradients have no AE equivalent, so those nodes become PNGs.
+  const liveOK = (p) => p.visible === false || p.type === 'SOLID' || (node.type !== 'TEXT' && LIVE_GRADIENTS[p.type]);
   if ('fills' in node) {
     if (node.fills === figma.mixed) {
       if (node.type !== 'TEXT') return 'mixed fills';
-    } else if (node.fills.some((p) => p.visible !== false && p.type !== 'SOLID')) {
-      return 'gradient/image fill';
+    } else if (!node.fills.every(liveOK)) {
+      return node.fills.some((p) => p.visible !== false && p.type === 'IMAGE') ? 'image fill' : 'gradient fill';
     }
   }
-  if (Array.isArray(node.strokes) && node.strokes.some((p) => p.visible !== false && p.type !== 'SOLID')) {
+  if (Array.isArray(node.strokes) && !node.strokes.every(liveOK)) {
     return 'gradient stroke';
   }
   return null;
@@ -231,8 +234,8 @@ async function emitShape(node, ctx, parentOp, geom, scope, as) {
   if (!geom || (geom.kind === 'path' && !geom.paths.length)) {
     return rasterize(node, ctx, parentOp, 'no vector geometry', scope);
   }
-  const fills = solidPaints(node.fills).reverse(); // AE wants top-most first
-  const strokes = solidPaints(node.strokes);
+  const fills = livePaints(node.fills, node.width, node.height).reverse(); // AE wants top-most first
+  const strokes = livePaints(node.strokes, node.width, node.height);
   const weight = typeof node.strokeWeight === 'number' ? node.strokeWeight : node.strokeTopWeight || 1;
   // Every visible stroke, top-most first, each with the node's weight, alignment, caps and dashes.
   const style = {
@@ -469,6 +472,39 @@ function isContainer(n) {
 
 function nodeOpacity(n) {
   return typeof n.opacity === 'number' ? n.opacity : 1;
+}
+
+const LIVE_GRADIENTS = { GRADIENT_LINEAR: 'linear', GRADIENT_RADIAL: 'radial' };
+
+// Figma's gradientTransform maps the node's 0-1 box into gradient space, where a linear gradient runs
+// (0, 0.5) -> (1, 0.5) and a radial one is centered on (0.5, 0.5) with its edge at (1, 0.5).
+// Invert it to get the handles in the box, then into AE's layer space (pixels from the center).
+function gradientPaint(p, w, h) {
+  const t = p.gradientTransform || [[1, 0, 0], [0, 1, 0]];
+  const [[a, c, e], [b, d, f]] = t;
+  const det = a * d - b * c || 1;
+  const inv = (x, y) => {
+    const u = x - e, v = y - f;
+    return [(d * u - c * v) / det, (-b * u + a * v) / det];
+  };
+  const toLayer = ([x, y]) => [round(x * w - w / 2), round(y * h - h / 2)];
+  const radial = p.type === 'GRADIENT_RADIAL';
+  return {
+    type: 'gradient',
+    kind: LIVE_GRADIENTS[p.type],
+    from: toLayer(inv(radial ? 0.5 : 0, 0.5)),
+    to: toLayer(inv(1, 0.5)),
+    opacity: typeof p.opacity === 'number' ? p.opacity : 1,
+    stops: (p.gradientStops || []).map((s) => ({ pos: round(s.position), r: round(s.color.r), g: round(s.color.g), b: round(s.color.b), a: round(s.color.a) })),
+  };
+}
+
+// Visible solid and live-gradient paints, bottom first (Figma order).
+function livePaints(paints, w, h) {
+  if (!Array.isArray(paints)) return [];
+  return paints
+    .filter((p) => p.visible !== false && (p.type === 'SOLID' || LIVE_GRADIENTS[p.type]))
+    .map((p) => (p.type === 'SOLID' ? { r: round(p.color.r), g: round(p.color.g), b: round(p.color.b), a: typeof p.opacity === 'number' ? p.opacity : 1 } : gradientPaint(p, w, h)));
 }
 
 function solidPaints(paints) {

@@ -281,10 +281,11 @@
         if (st.dashOffset) grp.addProperty("ADBE Vector Stroke Offset").setValue(st.dashOffset);
     }
 
-    function addStroke(vecs, st, ctx, name) {
-        var s = vecs.addProperty("ADBE Vector Graphic - Stroke");
-        s.property("ADBE Vector Stroke Color").setValue(rgb(st));
-        s.property("ADBE Vector Stroke Opacity").setValue((st.a === undefined ? 1 : st.a) * 100);
+    function isGradient(p) { return p && p.type === "gradient"; }
+
+    // Width, caps, joins, miter and dashes: shared by solid and gradient strokes.
+    function styleStroke(s, st, ctx, name) {
+        s.property("ADBE Vector Stroke Opacity").setValue((st.a === undefined ? (st.opacity === undefined ? 1 : st.opacity) : st.a) * 100);
         s.property("ADBE Vector Stroke Width").setValue(st.width);
         if (CAPS[st.cap]) s.property("ADBE Vector Stroke Line Cap").setValue(CAPS[st.cap]);
         if (JOINS[st.join]) s.property("ADBE Vector Stroke Line Join").setValue(JOINS[st.join]);
@@ -293,23 +294,68 @@
             try { s.property("ADBE Vector Stroke Miter Limit").setValue(st.miter); } catch (e) {}
         }
         try { addDashes(s, st, ctx, name); } catch (e) { ctx.warn(name + ": dashes couldn't be applied (" + e.message + ")."); }
+    }
+
+    function addStroke(vecs, st, ctx, name) {
+        var s = vecs.addProperty("ADBE Vector Graphic - Stroke");
+        s.property("ADBE Vector Stroke Color").setValue(rgb(isGradient(st) ? firstStop(st) : st));
+        styleStroke(s, st, ctx, name);
         return s;
     }
 
+    function addFill(vecs, f, evenOdd) {
+        var p = vecs.addProperty("ADBE Vector Graphic - Fill");
+        p.property("ADBE Vector Fill Color").setValue(rgb(isGradient(f) ? firstStop(f) : f));
+        p.property("ADBE Vector Fill Opacity").setValue((isGradient(f) ? (f.opacity === undefined ? 1 : f.opacity) : f.a) * 100);
+        if (evenOdd) p.property("ADBE Vector Fill Rule").setValue(2);
+        return p;
+    }
+
+    // Stand-in colour when a gradient can't be built live (no template, or a second gradient).
+    function firstStop(gr) {
+        var s = gr.stops && gr.stops.length ? gr.stops[0] : { r: 0.5, g: 0.5, b: 0.5 };
+        return { r: s.r, g: s.g, b: s.b };
+    }
+
+    // Type and direction are scriptable; the colours were written into the template by the panel.
+    function setGradient(prop, gr) {
+        prop.property("ADBE Vector Grad Type").setValue(gr.kind === "radial" ? 2 : 1);
+        if (gr.from) prop.property("ADBE Vector Grad Start Pt").setValue(gr.from);
+        if (gr.to) prop.property("ADBE Vector Grad End Pt").setValue(gr.to);
+    }
+
     function makeShape(comp, L, ctx) {
-        var layer = comp.layers.addShape();
-        var root = layer.property("ADBE Root Vectors Group");
         var g = detectPrimitive(L.geom) || L.geom;
         var strokes = L.matteSource ? [] : strokeList(L);
         var fills = L.fills || [];
         var k, s;
         if (L.matteSource && !fills.length) fills = [{ r: 1, g: 1, b: 1, a: 1 }]; // a mask needs alpha
 
+        // Live gradients: the first gradient fill and the first gradient stroke get real After Effects
+        // gradients. The layer comes from the panel's template copy (colours already in it); anything
+        // else on the shape is added next to them as usual.
+        var gFill = -1, gStroke = -1;
+        for (k = 0; k < fills.length; k++) if (gFill < 0 && isGradient(fills[k])) gFill = k;
+        for (k = 0; k < strokes.length; k++) if (gStroke < 0 && isGradient(strokes[k])) gStroke = k;
+        var layer = (gFill >= 0 || gStroke >= 0) && ctx.gradientLayer ? ctx.gradientLayer(comp, L) : null;
+        if (!layer && (gFill >= 0 || gStroke >= 0)) {
+            ctx.warn(L.name + ": gradient drawn with its first colour (the gradient template couldn't be loaded).");
+            gFill = gStroke = -1;
+        }
+        var live = !!layer;
+        if (!live) layer = comp.layers.addShape();
+        var root = layer.property("ADBE Root Vectors Group");
+
         // AE has no stroke alignment, so an inside / outside stroke gets its own group: a copy of the
         // geometry, Offset Paths by half the width, then the stroke. Fills and the editable rect /
-        // ellipse stay exactly as designed. Groups higher in the list render on top.
+        // ellipse stay exactly as designed. Groups higher in the list render on top. (A live gradient
+        // stroke has to stay in the template's group, so with gradients strokes are drawn centered.)
         var aligned = false, closed = isClosed(g);
         for (k = 0; k < strokes.length; k++) if (closed && strokes[k].align && strokes[k].align !== "CENTER") aligned = true;
+        if (aligned && live) {
+            aligned = false;
+            ctx.warn(L.name + ": inside/outside stroke drawn centered on a gradient shape.");
+        }
 
         if (aligned) {
             for (k = 0; k < strokes.length; k++) {
@@ -331,17 +377,63 @@
             }
         }
 
-        var grp = root.addProperty("ADBE Vector Group");
-        grp.name = L.name;
-        var vecs = grp.property("ADBE Vectors Group");
-        addGeometry(vecs, g);
-        // Items higher in the group render on top: strokes first (top-most first), then fills.
-        if (!aligned) for (k = 0; k < strokes.length; k++) addStroke(vecs, strokes[k], ctx, L.name);
+        var grp, vecs;
+        if (live) {
+            // Template group: Rectangle, Gradient Stroke, Gradient Fill. Swap the rectangle for the real
+            // geometry, keep the gradient paints that are used, then put everything in stacking order.
+            grp = root.property(1);
+            grp.name = L.name;
+            vecs = grp.property("ADBE Vectors Group");
+            vecs.property("ADBE Vector Shape - Rect").remove();
+            if (gStroke < 0) vecs.property("ADBE Vector Graphic - G-Stroke").remove();
+            if (gFill < 0) vecs.property("ADBE Vector Graphic - G-Fill").remove();
+            var before = vecs.numProperties;
+            addGeometry(vecs, g);
+            var geomCount = vecs.numProperties - before;
+            for (k = 0; k < geomCount; k++) vecs.property(before + 1 + k).moveTo(1 + k);
+        } else {
+            grp = root.addProperty("ADBE Vector Group");
+            grp.name = L.name;
+            vecs = grp.property("ADBE Vectors Group");
+            addGeometry(vecs, g);
+        }
+
+        // Paints, top-most first: strokes, then fills. Each one is tagged so it can be put in order.
+        var order = [], tag, p;
+        if (!aligned) {
+            for (k = 0; k < strokes.length; k++) {
+                tag = "Ascend paint " + order.length;
+                if (k === gStroke) {
+                    p = vecs.property("ADBE Vector Graphic - G-Stroke");
+                    setGradient(p, strokes[k]);
+                    styleStroke(p, strokes[k], ctx, L.name);
+                } else {
+                    if (isGradient(strokes[k])) ctx.warn(L.name + ": extra gradient stroke drawn with its first colour.");
+                    p = addStroke(vecs, strokes[k], ctx, L.name);
+                }
+                p.name = tag;
+                order.push({ tag: tag, name: k === gStroke ? "Gradient Stroke" : "Stroke" });
+            }
+        }
         for (k = 0; k < fills.length; k++) {
-            var f = vecs.addProperty("ADBE Vector Graphic - Fill");
-            f.property("ADBE Vector Fill Color").setValue(rgb(fills[k]));
-            f.property("ADBE Vector Fill Opacity").setValue(fills[k].a * 100);
-            if (g.evenOdd) f.property("ADBE Vector Fill Rule").setValue(2);
+            tag = "Ascend paint " + order.length;
+            if (k === gFill) {
+                p = vecs.property("ADBE Vector Graphic - G-Fill");
+                setGradient(p, fills[k]);
+                p.property("ADBE Vector Fill Opacity").setValue((fills[k].opacity === undefined ? 1 : fills[k].opacity) * 100);
+                if (g.evenOdd) p.property("ADBE Vector Fill Rule").setValue(2);
+            } else {
+                if (isGradient(fills[k])) ctx.warn(L.name + ": extra gradient fill drawn with its first colour.");
+                p = addFill(vecs, fills[k], g.evenOdd);
+            }
+            p.name = tag;
+            order.push({ tag: tag, name: k === gFill ? "Gradient Fill" : "Fill" });
+        }
+        var first = vecs.numProperties - order.length + 1;
+        for (k = 0; k < order.length; k++) {
+            p = vecs.property(order[k].tag);
+            p.moveTo(first + k);
+            vecs.property(first + k).name = order[k].name + (order.length > 2 ? " " + (k + 1) : "");
         }
         return layer;
     }
@@ -486,7 +578,34 @@
         var ctx = {
             warn: function (m) { warnings.push(m); },
             dir: function () { return dirCache || (dirCache = assetFolder()); },
-            bin: function () { return binCache || (binCache = binFolder()); }
+            bin: function () { return binCache || (binCache = binFolder()); },
+            // Live gradients: import the panel's template copy for this layer and copy its shape layer
+            // (whose gradient colours were written by the panel) into the comp.
+            gradientLayer: function (comp, L) {
+                var file = opts.gradients && opts.gradients[L.id];
+                if (!file) return null;
+                var folder = null;
+                try {
+                    folder = app.project.importFile(new ImportOptions(new File(file)));
+                    var src = null;
+                    for (var n = 1; n <= app.project.numItems; n++) {
+                        var it = app.project.item(n);
+                        if (it instanceof CompItem && it.parentFolder === folder) { src = it; break; }
+                    }
+                    if (!src || !src.numLayers) return null;
+                    src.layer(1).copyToComp(comp);
+                    var lay = comp.layer(1);
+                    lay.startTime = 0;
+                    lay.inPoint = 0;
+                    lay.outPoint = comp.duration;
+                    return lay;
+                } catch (e) {
+                    warnings.push((L.name || "Layer") + ": live gradient failed (" + e.message + ").");
+                    return null;
+                } finally {
+                    try { if (folder) folder.remove(); } catch (e2) {}
+                }
+            }
         };
         var built = {}; // payload id -> AE layer
         var mattesUsed = {};
@@ -679,7 +798,8 @@
             });
         },
         // path: the pulled payload (JSON file written by the panel); dir: folder holding its PNGs.
-        buildFile: function (path, dir, useActive, groups) {
+        // gradients: { layerId: template copy (.aepx) } written by the panel for live gradients.
+        buildFile: function (path, dir, useActive, groups, gradients) {
             return call(function () {
                 pulledDir = dir ? new Folder(dir) : null;
                 var data = parseJSON(readText(path));
@@ -687,7 +807,7 @@
                     var made = makeComps(data);
                     return { ok: true, kind: "comps", comps: made };
                 }
-                var res = build(data, { useActive: !!useActive, groups: !!groups });
+                var res = build(data, { useActive: !!useActive, groups: !!groups, gradients: gradients || {} });
                 return { ok: true, kind: "layers", count: res.count, comp: res.comp.name, source: data.source || "", errors: res.errors, warnings: res.warnings };
             });
         }
